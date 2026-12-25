@@ -1,0 +1,15 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#0b0c0f;--card:#13151a;--line:#262932;--fg:#eceef2;--mut:#9096a3;--a:#7c83ff;--b:#2dd4bf}
+.light{--bg:#f7f7f9;--card:#fff;--line:#e3e4e9;--fg:#15171c;--mut:#5d6370;--a:#4f46e5;--b:#0d9488}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif}
+h1{@apply text-3xl md:text-5xl font-semibold tracking-tight mb-3}h2{@apply text-xl font-semibold mt-12 mb-4}
+.mut{color:var(--mut)}
+.card{@apply rounded-xl border p-5 min-w-0 transition;background:var(--card);border-color:var(--line)}
+a.card:hover,button.card:hover{border-color:var(--a);transform:translateY(-2px)}
+.grid3{@apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3}
+.btn{@apply inline-block rounded-lg border px-4 py-2 text-sm;border-color:var(--line)}
+.btn.on{background:var(--a);border-color:var(--a);color:#fff}
+.input{@apply rounded-lg border px-3 py-2 text-sm min-w-0;background:var(--card);border-color:var(--line)}
+.badge{@apply inline-block rounded-full border px-2 py-0.5 text-xs mr-1 mb-1;border-color:var(--line)}
+.wrap{@apply overflow-x-auto card}
+table{@apply w-full text-sm whitespace-nowrap}th,td{@apply text-left p-2 border-b;border-color:var(--line)}
